@@ -47,7 +47,7 @@ const QUESTIONS = [
   },
   {
     "id": "03",
-    "title": "高速道路の二輪車",
+    "title": "高速道路の走行",
     "image": "highway_motorcycle_1200x675.png",
     "prompt": "８０km/hで高速道路を走行しています。この場合、どのようなことに注意して走行しますか？",
     "items": [
